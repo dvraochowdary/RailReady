@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:background="#071426"
+    android:padding="14dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:text="RailReady" android:textColor="#FFFFFF" android:textSize="28sp" android:textStyle="bold"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:text="Normal Reservation Auto-Fill Prototype" android:textColor="#A9BFD7" android:textSize="13sp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12dp"/>
+
+    <EditText android:id="@+id/from" android:hint="From station / code" android:textColor="#FFFFFF" android:textColorHint="#7891AA"
+        android:singleLine="true" android:backgroundTint="#318CFF" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/to" android:hint="To station / code" android:textColor="#FFFFFF" android:textColorHint="#7891AA"
+        android:singleLine="true" android:backgroundTint="#318CFF" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/date" android:hint="Journey date (DD/MM/YYYY)" android:textColor="#FFFFFF" android:textColorHint="#7891AA"
+        android:singleLine="true" android:backgroundTint="#318CFF" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Spinner android:id="@+id/classSpinner" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Spinner android:id="@+id/quotaSpinner" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button android:id="@+id/start" android:text="START RESERVATION" android:textStyle="bold"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"/>
+
+    <TextView android:id="@+id/status" android:text="Enter journey details, then start."
+        android:textColor="#A9BFD7" android:textSize="12sp" android:padding="8dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <WebView android:id="@+id/web" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>
