@@ -7,6 +7,8 @@ import android.webkit.*;
 import android.view.*;
 import android.widget.*;
 import java.util.*;
+import android.content.Intent;
+import android.net.Uri;
 
 public class MainActivity extends Activity {
     EditText from,to,date; Spinner cls,quota; TextView status; WebView web;
@@ -39,7 +41,11 @@ public class MainActivity extends Activity {
             status.setText("Please enter From, To and Journey Date."); return;
         }
         status.setText("Opening official IRCTC...");
-        web.loadUrl("https://www.irctc.co.in/");
+        Intent intent = new Intent(
+    Intent.ACTION_VIEW,
+    Uri.parse("https://www.irctc.co.in/")
+);
+startActivity(intent);
     }
 
     String js(String s){ return s.replace("\\","\\\\").replace("'","\\'").replace("\n"," "); }
